@@ -10,6 +10,6 @@ Level 7 pilot study exploring trends in GP-recorded Diabetes QOF prevalence acro
 
 ## Key Outputs
 - `PBHT7003_Pilot/outputs/pilot_trends_headline.png`: Chronological QOF prevalence trend comparison (n = 59 headline rows).
-- `PBHT7003_Pilot/outputs/england_imd_gradient.png`: England diabetes QOF prevalence by IMD decile (2025/26, pooled n = 20).
+- `PBHT7003_Pilot/england_imd_gradient.png`: England diabetes QOF prevalence by IMD decile (2025/26, pooled n = 20).
 - `PBHT7003_Pilot/outputs/fingertips_pilot_clean.csv`: Cleaned dataset for reporting and reproducibility.
 - `PBHT7003_Pilot/pbht7003_pilot_analysis.ipynb`: Reproducible Colab/Jupyter workflow.
